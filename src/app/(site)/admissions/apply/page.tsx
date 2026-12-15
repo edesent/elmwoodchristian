@@ -30,14 +30,24 @@ export default function ApplyPage() {
                 Ave, Brighton, CO 80601.
               </p>
             </div>
-            <a
-              href="/forms/enrollment-1st-12th.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-4 sm:mt-0 inline-flex shrink-0 items-center justify-center border border-crimson/30 text-crimson font-semibold px-6 py-3 rounded-sm uppercase tracking-[0.1em] text-sm hover:bg-crimson/5 transition-colors"
-            >
-              Download PDF Form
-            </a>
+            <div className="mt-4 sm:mt-0 flex shrink-0 flex-col gap-3">
+              <a
+                href="/forms/eca-grades-1-12-enrollment-application26-27.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center border border-crimson/30 text-crimson font-semibold px-6 py-3 rounded-sm uppercase tracking-[0.1em] text-sm hover:bg-crimson/5 transition-colors"
+              >
+                1st–12th Grade Form (PDF)
+              </a>
+              <a
+                href="/forms/eca-grades-pre-k5-enrollment-application26-27.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center border border-crimson/30 text-crimson font-semibold px-6 py-3 rounded-sm uppercase tracking-[0.1em] text-sm hover:bg-crimson/5 transition-colors"
+              >
+                Preschool–Kindergarten Form (PDF)
+              </a>
+            </div>
           </div>
 
           {/* Online enrollment — coming soon */}
