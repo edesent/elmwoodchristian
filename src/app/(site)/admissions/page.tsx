@@ -37,12 +37,12 @@ const downloads = [
   {
     title: "1st–12th Grade Enrollment Form",
     desc: "Printable application for students entering grades one through twelve.",
-    href: "/forms/enrollment-1st-12th.pdf",
+    href: "/forms/eca-grades-1-12-enrollment-application26-27.pdf",
   },
   {
     title: "Preschool–Kindergarten Enrollment Form",
     desc: "Printable application for our youngest learners, preschool through kindergarten.",
-    href: "/forms/enrollment-prek-k.pdf",
+    href: "/forms/eca-grades-pre-k5-enrollment-application26-27.pdf",
   },
   {
     title: "Tuition & Fees Information",
