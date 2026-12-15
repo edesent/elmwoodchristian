@@ -109,12 +109,12 @@ export default function AdmissionsPage() {
           <AnimateOnScroll>
             <p className="eyebrow text-crimson">Start Here</p>
             <h2 className="mt-5 font-serif text-4xl md:text-5xl text-ink leading-tight">
-              Apply online in minutes
+              Apply today
             </h2>
             <p className="mt-6 text-lg leading-relaxed text-text-body max-w-2xl mx-auto">
-              Our online application walks you through each section and creates a
-              completed PDF that&rsquo;s sent to our office. Prefer paper? You can
-              download the printable forms below.
+              Download the application for your child&rsquo;s grade, fill it out,
+              and return it to the school office. You can mail it, fax it to
+              720.685.9005, or drop it off in person.
             </p>
             <div className="mt-9 flex flex-col sm:flex-row gap-4 justify-center">
               <Link
